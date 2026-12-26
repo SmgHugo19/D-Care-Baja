@@ -138,9 +138,10 @@ const WA='526242260867',$=s=>document.querySelector(s),$$=s=>[...document.queryS
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const money=n=>'$'+Number(n).toLocaleString('es-MX');
 const CATS=[
-{id:'filipinas',n:'Filipinas',t:'Todo para quienes cuidan vidas',f:'size',sizes:['XS','S','S Petite','M','L','XL']},
-{id:'pantalones',n:'Pantalones',t:'Para todo tu turno',f:'size',sizes:['XS','S','S Petite','M','L','XL']},
+{id:'filipinas',n:'Filipinas',t:'Todo para quienes cuidan vidas',f:'size',sizes:['XS','S','M','L','XL']},
+{id:'pantalones',n:'Pantalones',t:'Para todo tu turno',f:'size',sizes:['XS','S','M','L','XL']},
 {id:'conjuntos',n:'Conjuntos',t:'Filipina y pantalón a juego',f:'size',sizes:['XS','S','M','L','XL'],gift:1},
+{id:'cubrepolvos',n:'Cubrepolvos',t:'Para completar tu uniforme',f:'size',sizes:['XS','S','M','L','XL']},
 {id:'temporada',n:'Productos de temporada',t:'Ediciones especiales',f:'tag',tl:'Tipo'},
 {id:'gorros',n:'Gorros quirúrgicos',t:'Estampados y lisos',f:'tag',tl:'Estilo',ar:'238/269'},
 {id:'accesorios',n:'Accesorios',t:'Lanyards, porta credenciales y más',f:'tag',tl:'Tipo',ar:'238/254'}];
